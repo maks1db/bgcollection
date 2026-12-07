@@ -1,0 +1,71 @@
+{
+  "slug": "darwins-journey",
+  "title": "Путешествие Дарвина",
+  "originalTitle": "Darwin's Journey",
+  "description": "Евроигра об исследованиях Галапагосских островов: улучшайте рабочих, изучайте новые дисциплины, собирайте образцы и отправляйте находки в музеи.",
+  "authors": [
+    "Simone Luciani",
+    "Nestore Mangone",
+    "Paolo Voto"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2023,
+  "complexity": 3.91,
+  "categories": [
+    "Исследование",
+    "Путешествия",
+    "Exploration",
+    "Travel"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Ownership",
+    "Pick-up and Deliver",
+    "Point to Point Movement",
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.82,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/darwins_journey/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.08,
+      "scale": 10,
+      "votes": 13160,
+      "url": "https://boardgamegeek.com/boardgame/322289"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.33,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1760939"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/darwins_journey"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/322289"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172058.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:45:24.217Z",
+  "cover": "darwins-journey/cover.jpg",
+  "gallery": []
+}

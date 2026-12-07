@@ -1,0 +1,73 @@
+{
+  "slug": "terraforming-mars-the-dice-game",
+  "title": "Terraforming Mars: The Dice Game",
+  "originalTitle": "Terraforming Mars: The Dice Game",
+  "description": "Самостоятельная игра о терраформировании Марса: производите ресурсы на специальных кубиках, разыгрывайте проекты и изменяйте глобальные параметры планеты.",
+  "authors": [
+    "Jacob Fryxelius",
+    "Daniel Fryxelius"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 14,
+  "year": 2023,
+  "complexity": 2.41,
+  "categories": [
+    "Кубики",
+    "Экономика",
+    "Научная фантастика",
+    "Dice",
+    "Economic",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Deck, Bag, and Pool Building",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "End Game Bonuses"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.33,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/terraforming_mars_the_dice_game/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.28,
+      "scale": 10,
+      "votes": 5121,
+      "url": "https://boardgamegeek.com/boardgame/296108"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1997244"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/terraforming_mars_the_dice_game"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/296108"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172104.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T21:01:17.194Z",
+  "cover": "terraforming-mars-the-dice-game/cover.jpg",
+  "gallery": []
+}

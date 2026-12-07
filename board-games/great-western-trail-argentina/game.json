@@ -1,0 +1,71 @@
+{
+  "slug": "great-western-trail-argentina",
+  "title": "Великий Западный Путь. Аргентина",
+  "originalTitle": "Great Western Trail: Argentina",
+  "description": "Самостоятельная игра серии о разведении и доставке скота. Участники собирают ценные стада, используют поезда и корабли, нанимают работников и развивают колоду, осваивая новые механики аргентинских пампасов.",
+  "authors": [
+    "Alexander Pfister",
+    "Chris Quilliams"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 75,
+  "playTimeMax": 150,
+  "minAge": 12,
+  "year": 2022,
+  "complexity": 3.91,
+  "categories": [
+    "Животные",
+    "Экономика",
+    "Animals"
+  ],
+  "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Ownership",
+    "Rondel",
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.14,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/great_western_trail_argentina/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.18,
+      "scale": 10,
+      "votes": 5843,
+      "url": "https://boardgamegeek.com/boardgame/364011"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2087961"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/great_western_trail_argentina"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/364011"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183350.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:52:35.347Z",
+  "cover": "great-western-trail-argentina/cover.jpg",
+  "gallery": [
+    "great-western-trail-argentina/gallery-1.jpg"
+  ]
+}

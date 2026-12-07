@@ -1,0 +1,71 @@
+{
+  "slug": "mottainai",
+  "title": "Моттаинай",
+  "originalTitle": "Mottainai",
+  "description": "Компактная, но глубокая карточная игра о работе в храме. Карты одновременно служат заданиями, материалами и произведениями: игроки выполняют действия, собирают ресурсы, создают работы для посетителей и комбинируют их способности.",
+  "authors": [
+    "Carl Chudyk",
+    "Alanna Cervenak"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 15,
+  "playTimeMax": 30,
+  "minAge": 13,
+  "year": 2015,
+  "complexity": 3.17,
+  "categories": [
+    "Карточная",
+    "Распечатай и играй",
+    "Card Game",
+    "Print & Play"
+  ],
+  "mechanics": [
+    "Follow",
+    "Hand Management",
+    "Multi-Use Cards",
+    "Set Collection",
+    "Team-Based Game",
+    "Variable Phase Order"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.33,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/mottainai/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.04,
+      "scale": 10,
+      "votes": 4731,
+      "url": "https://boardgamegeek.com/boardgame/175199"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.81,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/545627"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/mottainai"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/175199"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183918.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:17:33.775Z",
+  "cover": "mottainai/cover.jpg",
+  "gallery": []
+}

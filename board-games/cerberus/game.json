@@ -1,0 +1,78 @@
+{
+  "slug": "cerberus",
+  "title": "Цербер",
+  "originalTitle": "Cerberus",
+  "description": "Полукооперативный побег из подземного мира, охраняемого трёхголовым Цербером. Игрокам нужно сообща добраться до лодки, но мест всем не хватит, поэтому сотрудничество постепенно сменяется жертвами и торгом.",
+  "authors": [
+    "Pierre Buty",
+    "Pierre Ples"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 7,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2018,
+  "complexity": 1.74,
+  "categories": [
+    "Приключения",
+    "Мифология",
+    "Переговоры",
+    "Adventure",
+    "Mythology",
+    "Negotiation"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Modular Board",
+    "Semi-Cooperative Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.51,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/cerberus/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.63,
+      "scale": 10,
+      "votes": 1550,
+      "url": "https://boardgamegeek.com/boardgame/256918"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.22,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1324726"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/cerberus"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/256918"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_171547.jpg",
+    "raw-images/IMG_20261206_171553.jpg",
+    "raw-images/IMG_20261206_172030.jpg",
+    "raw-images/IMG_20261206_172033.jpg",
+    "raw-images/IMG_20261206_172109.jpg",
+    "raw-images/IMG_20261206_172112.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:42:01.062Z",
+  "cover": "cerberus/cover.jpg",
+  "gallery": [
+    "cerberus/gallery-1.jpg"
+  ]
+}

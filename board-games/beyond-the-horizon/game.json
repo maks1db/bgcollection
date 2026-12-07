@@ -1,0 +1,76 @@
+{
+  "slug": "beyond-the-horizon",
+  "title": "Вдали за Горизонтом",
+  "originalTitle": "Beyond the Horizon",
+  "description": "Цивилизационная стратегия об исследовании земель, строительстве городов и развитии технологий, экономики и культуры.",
+  "authors": [
+    "Klemens Franz",
+    "Ben Pinchback",
+    "Matt Riddle",
+    "Adam Hill",
+    "Agnieszka Dabrowiecka",
+    "Dennis K. Chan"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2024,
+  "complexity": 3.43,
+  "categories": [
+    "Цивилизации",
+    "Строительство",
+    "Civilization",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Map Addition",
+    "Ownership",
+    "Point to Point Movement",
+    "Tech Trees / Tech Tracks"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.83,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/beyond_the_horizon_2/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.46,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2371234"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": 1434,
+      "url": "https://boardgamegeek.com/boardgame/421310"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/beyond_the_horizon_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/421310"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_171553.jpg",
+    "raw-images/IMG_20261206_172033.jpg",
+    "raw-images/IMG_20261206_172112.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:33:33.074Z",
+  "cover": "beyond-the-horizon/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "schadenfreude",
+  "title": "Schadenfreude",
+  "originalTitle": "Schadenfreude",
+  "description": "Необычная игра на взятки, в которой взятку забирает вторая по старшинству карта ведущей масти. Игроки собирают карты для очков, но повторы одного достоинства сгорают, а побеждает тот, кто точнее всего приблизится к 40 очкам, не превысив их.",
+  "authors": [
+    "ctr"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 15,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2020,
+  "complexity": 1.76,
+  "categories": [
+    "Карточная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Set Collection",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.48,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/schadenfreude/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.63,
+      "scale": 10,
+      "votes": 2452,
+      "url": "https://boardgamegeek.com/boardgame/324711"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.38,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2209662"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/schadenfreude"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/324711"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183943.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:53:46.635Z",
+  "cover": "schadenfreude/cover.jpg",
+  "gallery": [
+    "schadenfreude/gallery-1.jpg"
+  ]
+}

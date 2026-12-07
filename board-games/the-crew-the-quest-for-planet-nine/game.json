@@ -1,0 +1,72 @@
+{
+  "slug": "the-crew-the-quest-for-planet-nine",
+  "title": "Экипаж. Экспедиция к девятой планете",
+  "originalTitle": "The Crew: The Quest for Planet 9",
+  "description": "Кооперативная игра на взятки о космической экспедиции. Команда выполняет 50 миссий с разными заданиями, но обсуждать карты на руках можно лишь в строго ограниченной форме.",
+  "authors": [
+    "Thomas Sing",
+    "Marco Armbruster"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2019,
+  "complexity": 1.97,
+  "categories": [
+    "Карточная",
+    "Научная фантастика",
+    "Космос",
+    "Card Game",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Deduction",
+    "Scenario / Mission / Campaign Game",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.24,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_crew_the_quest_for_planet_9/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.74,
+      "scale": 10,
+      "votes": 49939,
+      "url": "https://boardgamegeek.com/boardgame/284083"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1556451"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_crew_the_quest_for_planet_9"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/284083"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175321.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T05:26:35.648Z",
+  "cover": "the-crew-the-quest-for-planet-nine/cover.jpg",
+  "gallery": []
+}

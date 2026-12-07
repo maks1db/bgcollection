@@ -1,0 +1,72 @@
+{
+  "slug": "infiltraitors",
+  "title": "Под Прицелом",
+  "originalTitle": "Infiltraitors",
+  "description": "Кооперативная дедуктивная игра о поиске предателей в секретном агентстве. Подсказки о картах в руках участников помогают определить номера и масти подозреваемых в двадцати миссиях разной сложности.",
+  "authors": [
+    "John Kean",
+    "Liam Kean"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2023,
+  "complexity": 2.09,
+  "categories": [
+    "Карточная",
+    "Секретные агенты",
+    "Card Game",
+    "Spies / Secret Agents"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Deduction",
+    "Hand Management",
+    "Move Through Deck"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.02,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/infiltraitors/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.15,
+      "scale": 10,
+      "votes": 789,
+      "url": "https://boardgamegeek.com/boardgame/353945"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.61,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2414191"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/infiltraitors"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/353945"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:54:28.386Z",
+  "cover": "infiltraitors/cover.jpg",
+  "gallery": [
+    "infiltraitors/gallery-1.jpg"
+  ]
+}

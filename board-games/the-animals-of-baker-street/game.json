@@ -1,0 +1,73 @@
+{
+  "slug": "the-animals-of-baker-street",
+  "title": "Шерлок Пёс. Детектив с Бейкер-стрит",
+  "originalTitle": "The Animals of Baker Street",
+  "description": "Кооперативный детектив о животных с Бейкер-стрит, которые учатся у пса Тоби расследовать запутанные дела и действуют как единая команда.",
+  "authors": [
+    "Biboun",
+    "Clémentine Beauvais",
+    "David A. Neale",
+    "Dave Neale"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2022,
+  "complexity": 1.81,
+  "categories": [
+    "Приключения",
+    "Животные",
+    "Дедукция",
+    "Adventure",
+    "Animals",
+    "Deduction"
+  ],
+  "mechanics": [
+    "Cooperative Game",
+    "Deduction"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_animals_of_baker_street/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.49,
+      "scale": 10,
+      "votes": 947,
+      "url": "https://boardgamegeek.com/boardgame/359124"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.45,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2055457"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_animals_of_baker_street"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/359124"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_171553.jpg",
+    "raw-images/IMG_20261206_172033.jpg",
+    "raw-images/IMG_20261206_172112.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T05:25:28.345Z",
+  "cover": "the-animals-of-baker-street/cover.jpg",
+  "gallery": []
+}

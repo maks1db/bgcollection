@@ -1,0 +1,76 @@
+{
+  "slug": "recall",
+  "title": "Воспоминания",
+  "originalTitle": "Recall",
+  "description": "Стратегическая игра о развитии племён и исследовании следов древних цивилизаций. Игроки заселяют земли, строят мастерские и памятники, улучшают карты и действия, а также выбирают пути развития, влияющие на итоговые очки.",
+  "authors": [
+    "Kristian Amundsen Østby",
+    "Helge Meissner",
+    "Anna Wermlund",
+    "Gjermund Bohne",
+    "Kjetil Svendsen",
+    "Reese Keefe"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2025,
+  "complexity": 3.63,
+  "categories": [
+    "Цивилизации",
+    "Исследование",
+    "Индустриальные",
+    "Civilization",
+    "Exploration",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Action Retrieval",
+    "End Game Bonuses",
+    "Income",
+    "Map Addition",
+    "Modular Board"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.28,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/recall_3/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.32,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2486466"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.06,
+      "scale": 10,
+      "votes": 1844,
+      "url": "https://boardgamegeek.com/boardgame/446493"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/recall_3"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/446493"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-06T20:31:38.884Z",
+  "cover": "recall/cover.jpg",
+  "gallery": [
+    "recall/gallery-1.jpg"
+  ]
+}

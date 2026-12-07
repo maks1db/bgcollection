@@ -1,0 +1,72 @@
+{
+  "slug": "zoollywood",
+  "title": "Zoollywood. Полярное приключение",
+  "originalTitle": "Zoollywood",
+  "description": "Абстрактная тактическая игра о съёмках фильма в Королевстве Зверей. Два пингвина-актёра соревнуются за главную роль, а карты импровизации и сцен меняют условия каждой партии.",
+  "authors": [
+    "Liu Xiao",
+    "HaoYuan Zhang"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2020,
+  "complexity": 2.17,
+  "categories": [
+    "Абстрактные",
+    "Животные",
+    "Юмор",
+    "Миниатюры",
+    "Abstract Strategy",
+    "Animals",
+    "Humor",
+    "Miniatures"
+  ],
+  "mechanics": [
+    "Bias",
+    "Catch the Leader",
+    "Chaining",
+    "Command Cards",
+    "Grid Movement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.21,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/zoollywood/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.17,
+      "scale": 10,
+      "votes": 334,
+      "url": "https://boardgamegeek.com/boardgame/304333"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/zoollywood"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/304333"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181522.jpg",
+    "raw-images/IMG_20261206_181525.jpg",
+    "raw-images/IMG_20261206_181530.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T05:41:07.591Z",
+  "cover": "zoollywood/cover.jpg",
+  "gallery": [
+    "zoollywood/gallery-1.jpg",
+    "zoollywood/gallery-2.jpg"
+  ]
+}

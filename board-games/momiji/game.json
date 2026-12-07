@@ -1,0 +1,68 @@
+{
+  "slug": "momiji",
+  "title": "Момиджи",
+  "originalTitle": "Momiji",
+  "description": "Карточная игра о сборе осенних листьев в императорских садах Японии. Игроки раскладывают карты в стопки по цветам, выполняют условия для получения жёлудей и тратят их на победные очки и особые действия.",
+  "authors": [
+    "Francesco Testini",
+    "Dario Massarenti",
+    "Apolline Etienne"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2021,
+  "complexity": 1.83,
+  "categories": [
+    "Карточная",
+    "Память",
+    "Математика",
+    "Card Game",
+    "Number"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Memory",
+    "Open Drafting",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Variable Player Powers"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.44,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/momiji/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.71,
+      "scale": 10,
+      "votes": 740,
+      "url": "https://boardgamegeek.com/boardgame/322282"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/momiji"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/322282"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181517.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:15:38.691Z",
+  "cover": "momiji/cover.jpg",
+  "gallery": [
+    "momiji/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "seers-catalog",
+  "title": "Каталог провидца",
+  "originalTitle": "Seers Catalog",
+  "description": "Карточная игра от Taylor Reiner с иллюстрациями Christine Mitzuk.",
+  "authors": [
+    "Christine Mitzuk",
+    "Taylor Reiner"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2024,
+  "complexity": 1.95,
+  "categories": [
+    "Карточная",
+    "Card Game",
+    "Fantasy",
+    "Horror"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Ladder Climbing",
+    "Variable Player Powers"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.63,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/seers_catalog/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.87,
+      "scale": 10,
+      "votes": 920,
+      "url": "https://boardgamegeek.com/boardgame/415981"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/seers_catalog"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/415981"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183941.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:56:15.840Z",
+  "cover": "seers-catalog/cover.jpg",
+  "gallery": []
+}

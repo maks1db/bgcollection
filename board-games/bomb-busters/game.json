@@ -1,0 +1,76 @@
+{
+  "slug": "bomb-busters",
+  "title": "Это Бомба",
+  "originalTitle": "Bomb Busters",
+  "description": "Кооперативная дедуктивная игра об обезвреживании бомбы. Участники по значениям собственных проводов вычисляют совпадения у коллег и перерезают пары, избегая опасных красных проводов.",
+  "authors": [
+    "Hisashi Hayashi"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2024,
+  "complexity": 2.01,
+  "categories": [
+    "Дедукция",
+    "Секретные агенты",
+    "Deduction"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Deduction",
+    "Memory",
+    "Once-Per-Game Abilities"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.17,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/bomb_busters/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.69,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2386637"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.02,
+      "scale": 10,
+      "votes": 16978,
+      "url": "https://boardgamegeek.com/boardgame/413246"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/bomb_busters"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/413246"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_171547.jpg",
+    "raw-images/IMG_20261206_171553.jpg",
+    "raw-images/IMG_20261206_172030.jpg",
+    "raw-images/IMG_20261206_172033.jpg",
+    "raw-images/IMG_20261206_172109.jpg",
+    "raw-images/IMG_20261206_172112.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:34:27.512Z",
+  "cover": "bomb-busters/cover.jpg",
+  "gallery": [
+    "bomb-busters/gallery-1.jpg"
+  ]
+}

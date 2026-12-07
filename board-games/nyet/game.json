@@ -1,0 +1,70 @@
+{
+  "slug": "nyet",
+  "title": "Nyet!",
+  "originalTitle": "Nyet!",
+  "description": "Командная игра на взятки, в которой условия раунда создают сами участники. Перед началом они по очереди вычёркивают варианты первого игрока, козырей, сброса и ценности взяток, пока в каждой категории не останется один выбор.",
+  "authors": [
+    "Stefan Dorra",
+    "Franz Vohwinkel",
+    "Biboun"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 60,
+  "playTimeMax": 60,
+  "minAge": 10,
+  "year": 1997,
+  "complexity": 1.91,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Open Drafting",
+    "Team-Based Game",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.76,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/nyet/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.78,
+      "scale": 10,
+      "votes": 3051,
+      "url": "https://boardgamegeek.com/boardgame/1107"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.99,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/618195"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/nyet"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/1107"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:21:38.277Z",
+  "cover": "nyet/cover.jpg",
+  "gallery": []
+}

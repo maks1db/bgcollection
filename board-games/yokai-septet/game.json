@@ -1,0 +1,72 @@
+{
+  "slug": "yokai-septet",
+  "title": "Семь ёкаев",
+  "originalTitle": "Yokai Septet",
+  "description": "Карточная игра на взятки о соперничестве оммёдзи, которые ловят духов ёкаев. Игроки собирают ценных главарей, следуя правилам мастей, а в партии на четверых сражаются командами по два человека.",
+  "authors": [
+    "Muneyuki Yokouchi",
+    "yio",
+    "Muneyuki Yokouchi (横内宗幸)"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2018,
+  "complexity": 1.85,
+  "categories": [
+    "Карточная",
+    "Фэнтези",
+    "Мифология",
+    "Card Game",
+    "Fantasy",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Team-Based Game",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.63,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/yokai_septet/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.43,
+      "scale": 10,
+      "votes": 1723,
+      "url": "https://boardgamegeek.com/boardgame/251433"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/yokai_septet"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/251433"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183918.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T05:40:44.991Z",
+  "cover": "yokai-septet/cover.jpg",
+  "gallery": [
+    "yokai-septet/gallery-1.jpg",
+    "yokai-septet/gallery-2.jpg",
+    "yokai-septet/gallery-3.jpg",
+    "yokai-septet/gallery-4.jpg",
+    "yokai-septet/gallery-5.jpg",
+    "yokai-septet/gallery-6.jpg",
+    "yokai-septet/gallery-7.jpg",
+    "yokai-septet/gallery-8.jpg"
+  ]
+}

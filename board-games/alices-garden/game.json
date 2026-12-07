@@ -1,0 +1,72 @@
+{
+  "slug": "alices-garden",
+  "title": "Сад Алисы",
+  "originalTitle": "Alice's Garden",
+  "description": "Игра о создании королевского сада по мотивам приключений Алисы. Участники размещают растения и элементы сада, учитывая требования к расположению деревьев, роз и дорожек для придворных.",
+  "authors": [
+    "Ikhwan Kwon",
+    "Eugenia Smolenceva"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2020,
+  "complexity": 1.45,
+  "categories": [
+    "Поп-культура",
+    "Строительство",
+    "Novel-based",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Grid Coverage",
+    "I Cut, You Choose",
+    "Open Drafting",
+    "Tile Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/alices_garden/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": 1693,
+      "url": "https://boardgamegeek.com/boardgame/298635"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.07,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1606519"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/alices_garden"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/298635"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183318.jpg",
+    "raw-images/IMG_20261206_183948.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:14:57.383Z",
+  "cover": "alices-garden/cover.jpg",
+  "gallery": [
+    "alices-garden/gallery-1.jpg"
+  ]
+}

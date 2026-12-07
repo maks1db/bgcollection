@@ -1,0 +1,72 @@
+{
+  "slug": "colt-express-horses-stagecoach",
+  "title": "Кольт Экспресс. Лошади и Дилижанс",
+  "originalTitle": "Colt Express: Horses & Stagecoach",
+  "description": "Дополнение к «Кольт Экспресс» вводит лошадей, дилижанс и заложников. Новые компоненты расширяют действия бандитов и добавляют вариативность в ограбление поезда.",
+  "authors": [
+    "Christophe Raimbault"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 10,
+  "year": 2015,
+  "complexity": 2.19,
+  "categories": [
+    "Дикий запад",
+    "American West",
+    "Expansion for Base-game",
+    "Fighting",
+    "Trains"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Hand Management",
+    "Memory",
+    "Modular Board",
+    "Open Drafting"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.56,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/colt_express_horses_stagecoach/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.43,
+      "scale": 10,
+      "votes": 2848,
+      "url": "https://boardgamegeek.com/boardgame/181158"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.91,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/589727"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/colt_express_horses_stagecoach"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/181158"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183347.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:44:16.536Z",
+  "cover": "colt-express-horses-stagecoach/cover.jpg",
+  "gallery": [
+    "colt-express-horses-stagecoach/gallery-1.jpg"
+  ]
+}

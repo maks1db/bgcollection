@@ -1,0 +1,80 @@
+{
+  "slug": "seti",
+  "title": "SETI: Search for Extraterrestrial Intelligence",
+  "originalTitle": "SETI: Search for Extraterrestrial Intelligence",
+  "description": "Научные учреждения ищут внеземную жизнь: запускают зонды к планетам, исследуют звёздные системы телескопами, анализируют данные и улучшают оборудование.",
+  "authors": [
+    "Jakub Politzer",
+    "František Sedláček",
+    "Ondrej Hrdina",
+    "Jiří Kůs",
+    "Tomáš Holek",
+    "Jiří Mikovec",
+    "Oto Kandera",
+    "Jakub Lang",
+    "Michaela Lovecká",
+    "Petra Ramešová",
+    "Petr Štich (III)",
+    "Josef Surý"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 160,
+  "minAge": 14,
+  "year": 2024,
+  "complexity": 3.85,
+  "categories": [
+    "Научная фантастика",
+    "Космос",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "End Game Bonuses",
+    "Income",
+    "Multi-Use Cards",
+    "Resource to Move"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.36,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/seti_search_for_extraterrestrial_intelligence/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.48,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2356387"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.41,
+      "scale": 10,
+      "votes": 23551,
+      "url": "https://boardgamegeek.com/boardgame/418059"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/seti_search_for_extraterrestrial_intelligence"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/418059"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172106.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:56:39.753Z",
+  "cover": "seti/cover.jpg",
+  "gallery": []
+}

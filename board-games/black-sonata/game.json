@@ -1,0 +1,75 @@
+{
+  "slug": "black-sonata",
+  "title": "Чёрная соната",
+  "originalTitle": "Black Sonata",
+  "description": "Одиночная дедуктивная игра о поисках Смуглой дамы из сонетов Шекспира. Игрок отслеживает её перемещения по шекспировскому Лондону, собирает подсказки и пытается правильно назвать три черты её личности.",
+  "authors": [
+    "John Kean"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 12,
+  "year": 2017,
+  "complexity": 2.12,
+  "categories": [
+    "Дедукция",
+    "Распечатай и играй",
+    "Ренессанс",
+    "Deduction",
+    "Print & Play",
+    "Renaissance"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Deduction",
+    "Hidden Movement",
+    "Point to Point Movement",
+    "Push Your Luck",
+    "Solo / Solitaire Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.85,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/black_sonata/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.46,
+      "scale": 10,
+      "votes": 3911,
+      "url": "https://boardgamegeek.com/boardgame/231218"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.93,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1265875"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/black_sonata"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/231218"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181512.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:19:30.355Z",
+  "cover": "black-sonata/cover.jpg",
+  "gallery": [
+    "black-sonata/gallery-1.jpg",
+    "black-sonata/gallery-2.jpg"
+  ]
+}

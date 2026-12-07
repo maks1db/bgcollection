@@ -1,0 +1,61 @@
+{
+  "slug": "inventions-evolution-of-ideas",
+  "title": "Изобретения. Эволюция идей",
+  "originalTitle": "Inventions: Evolution of Ideas",
+  "description": "Превращайте карты идей в значимые изобретения, распространяйте технологии по миру и развивайте экономику и культуру общества.",
+  "authors": [
+    "Vital Lacerda",
+    "Ian O'Toole"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 150,
+  "minAge": 14,
+  "year": 2024,
+  "complexity": 4.6,
+  "categories": [
+    "Цивилизации",
+    "Индустриальные",
+    "Civilization",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Point to Point Movement",
+    "Solo / Solitaire Game",
+    "Worker Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.95,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/inventions_evolution_of_ideas/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.91,
+      "scale": 10,
+      "votes": 3116,
+      "url": "https://boardgamegeek.com/boardgame/347305"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/inventions_evolution_of_ideas"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/347305"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:54:51.014Z",
+  "cover": "inventions-evolution-of-ideas/cover.jpg",
+  "gallery": []
+}

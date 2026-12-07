@@ -1,0 +1,69 @@
+{
+  "slug": "raiders-of-scythia",
+  "title": "Всадники Скифии",
+  "originalTitle": "Raiders of Scythia",
+  "description": "Стратегическая игра о скифских набегах. Участники собирают отряды, тренируют животных, запасаются провиантом и грабят поселения, выполняя задания и зарабатывая победные очки.",
+  "authors": [
+    "Shem Phillips"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 80,
+  "minAge": 12,
+  "year": 2020,
+  "complexity": 2.77,
+  "categories": [
+    "Древность",
+    "Ancient"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Hand Management",
+    "Open Drafting"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.21,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/raiders_of_scythia/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.69,
+      "scale": 10,
+      "votes": 7291,
+      "url": "https://boardgamegeek.com/boardgame/301880"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.13,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1621059"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/raiders_of_scythia"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/301880"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181522.jpg",
+    "raw-images/IMG_20261206_181525.jpg",
+    "raw-images/IMG_20261206_181530.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:30:06.323Z",
+  "cover": "raiders-of-scythia/cover.jpg",
+  "gallery": []
+}

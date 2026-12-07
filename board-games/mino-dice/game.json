@@ -1,0 +1,71 @@
+{
+  "slug": "mino-dice",
+  "title": "Минодайс",
+  "originalTitle": "Mino Dice",
+  "description": "Быстрая игра с разнообразными кубиками, в которой участники не только надеются на удачные броски, но и заранее предсказывают свои комбинации, проверяя удачу и интуицию.",
+  "authors": [
+    "Manfred Reindl",
+    "Eckhard Freytag"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2016,
+  "complexity": 1.58,
+  "categories": [
+    "Кубики",
+    "Детская",
+    "Мифология",
+    "Dice",
+    "Pirates"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Predictive Bid",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.17,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/skull_king_das_wurfelspiel/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.87,
+      "scale": 10,
+      "votes": 1757,
+      "url": "https://boardgamegeek.com/boardgame/191071"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/skull_king_das_wurfelspiel"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/191071"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183927.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:14:53.666Z",
+  "cover": "mino-dice/cover.jpg",
+  "gallery": [
+    "mino-dice/gallery-1.jpg",
+    "mino-dice/gallery-2.jpg",
+    "mino-dice/gallery-3.jpg",
+    "mino-dice/gallery-4.jpg",
+    "mino-dice/gallery-5.jpg",
+    "mino-dice/gallery-6.jpg",
+    "mino-dice/gallery-7.jpg",
+    "mino-dice/gallery-8.jpg"
+  ]
+}

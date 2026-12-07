@@ -1,0 +1,73 @@
+{
+  "slug": "bunny-kingdom",
+  "title": "Королевство Кроликов",
+  "originalTitle": "Bunny Kingdom",
+  "description": "Семейная стратегия Ричарда Гарфилда о кроликах, которые выбирают карты, захватывают земли, добывают ресурсы и строят города.",
+  "authors": [
+    "Richard Garfield",
+    "Paul Mafayon"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2017,
+  "complexity": 2.3,
+  "categories": [
+    "Животные",
+    "Средневековые",
+    "Строительство",
+    "Animals",
+    "Medieval",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Hand Management",
+    "Simultaneous Action Selection",
+    "Square Grid"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/bunny_kingdom/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.4,
+      "scale": 10,
+      "votes": 15295,
+      "url": "https://boardgamegeek.com/boardgame/184921"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1070335"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/bunny_kingdom"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/184921"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172037.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:20:15.663Z",
+  "cover": "bunny-kingdom/cover.jpg",
+  "gallery": []
+}

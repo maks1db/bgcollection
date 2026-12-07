@@ -1,0 +1,73 @@
+{
+  "slug": "cafe",
+  "title": "Кофе",
+  "originalTitle": "Café",
+  "description": "Экономическая игра о развитии португальской кофейной индустрии начала XX века. Игроки управляют компаниями, создают плантации, обжаривают зёрна и организуют сбыт, стараясь выстроить наиболее эффективную производственную цепочку.",
+  "authors": [
+    "Costa",
+    "Rôla"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2020,
+  "complexity": 2.06,
+  "categories": [
+    "Фермерские",
+    "Индустриальные",
+    "Card Game",
+    "Economic",
+    "Farming",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Contracts",
+    "Grid Coverage",
+    "Highest-Lowest Scoring",
+    "Layering"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.68,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/cafe/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.14,
+      "scale": 10,
+      "votes": 4557,
+      "url": "https://boardgamegeek.com/boardgame/284936"
+    },
+    {
+      "source": "Tesera",
+      "value": 5.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1789289"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/cafe"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/284936"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-06T19:20:38.199Z",
+  "cover": "cafe/cover.jpg",
+  "gallery": [
+    "cafe/gallery-1.jpg",
+    "cafe/gallery-2.jpg"
+  ]
+}

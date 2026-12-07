@@ -1,0 +1,68 @@
+{
+  "slug": "iki",
+  "title": "IKI. Игра о мастерах эпохи Эдо",
+  "originalTitle": "IKI",
+  "description": "Стратегия о повседневной жизни старого Эдо: игроки нанимают и развивают ремесленников, торгуют в районе Нихонбаси и стремятся воплотить философию «ики».",
+  "authors": [
+    "Koota Yamada",
+    "Dommiy"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2015,
+  "complexity": 3.05,
+  "categories": [
+    "Средневековые",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Income",
+    "Open Drafting",
+    "Ownership",
+    "Rondel",
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.66,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/iki/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.58,
+      "scale": 10,
+      "votes": 7088,
+      "url": "https://boardgamegeek.com/boardgame/177478"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.19,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/700621"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/iki"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/177478"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172045.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:53:20.596Z",
+  "cover": "iki/cover.jpg",
+  "gallery": []
+}

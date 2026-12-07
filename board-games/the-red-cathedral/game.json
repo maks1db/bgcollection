@@ -1,0 +1,72 @@
+{
+  "slug": "the-red-cathedral",
+  "title": "Красный Собор",
+  "originalTitle": "The Red Cathedral",
+  "description": "Артели мастеров строят собор по приказу Ивана Грозного, добывают материалы на меняющемся рынке, возводят секции и украшают их драгоценностями.",
+  "authors": [
+    "Israel Cendrero",
+    "Sheila Santos",
+    "Isra C.",
+    "Shei S."
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 80,
+  "playTimeMax": 80,
+  "minAge": 10,
+  "year": 2020,
+  "complexity": 2.82,
+  "categories": [
+    "Кубики",
+    "Экономика",
+    "Dice",
+    "Economic"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Contracts",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Rondel"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.46,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_red_cathedral/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.65,
+      "scale": 10,
+      "votes": 16183,
+      "url": "https://boardgamegeek.com/boardgame/227224"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1763196"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_red_cathedral"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/227224"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172055.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T05:28:50.463Z",
+  "cover": "the-red-cathedral/cover.jpg",
+  "gallery": []
+}

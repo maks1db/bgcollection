@@ -1,0 +1,77 @@
+{
+  "slug": "on-mars",
+  "title": "На Марсе",
+  "originalTitle": "On Mars",
+  "description": "Развивайте марсианскую колонию: стройте модули, добывайте ресурсы, исследуйте технологии и управляйте связями между поверхностью планеты и орбитой.",
+  "authors": [
+    "Vital Lacerda",
+    "Ian O'Toole"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 150,
+  "minAge": 14,
+  "year": 2019,
+  "complexity": 4.62,
+  "categories": [
+    "Строительство",
+    "Экономика",
+    "Исследование",
+    "Научная фантастика",
+    "Космос",
+    "City Building",
+    "Economic",
+    "Exploration",
+    "Science Fiction",
+    "Space Exploration",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Delayed Purchase",
+    "End Game Bonuses",
+    "Hexagon Grid",
+    "Income"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.13,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/on_mars/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.16,
+      "scale": 10,
+      "votes": 15488,
+      "url": "https://boardgamegeek.com/boardgame/184267"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.38,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/913526"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/on_mars"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/184267"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:23:10.382Z",
+  "cover": "on-mars/cover.jpg",
+  "gallery": []
+}

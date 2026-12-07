@@ -1,0 +1,65 @@
+{
+  "slug": "brian-boru",
+  "title": "Brian Boru: High King of Ireland",
+  "originalTitle": "Brian Boru: High King of Ireland",
+  "description": "Претенденты на верховную власть объединяют Ирландию силой, браками и политическими союзами. Одновременно нужно отражать набеги викингов, строить монастыри и получать поддержку поселений.",
+  "authors": [
+    "Peer Sylvester",
+    "Deirdre de Barra"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2021,
+  "complexity": 2.57,
+  "categories": [
+    "Средневековые",
+    "Card Game",
+    "Medieval",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Closed Drafting",
+    "Hand Management",
+    "King of the Hill",
+    "Multi-Use Cards"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/brian_boru_high_king_of_ireland/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.45,
+      "scale": 10,
+      "votes": 5236,
+      "url": "https://boardgamegeek.com/boardgame/337765"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/brian_boru_high_king_of_ireland"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/337765"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:19:53.020Z",
+  "cover": "brian-boru/cover.jpg",
+  "gallery": [
+    "brian-boru/gallery-1.jpg"
+  ]
+}

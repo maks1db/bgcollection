@@ -1,0 +1,73 @@
+{
+  "slug": "in-a-grove",
+  "title": "In a Grove",
+  "originalTitle": "In a Grove",
+  "description": "Карточная игра на блеф и дедукцию. Игроки тайно изучают силуэты, меняют подозреваемых и выставляют обвинения, пытаясь вычислить преступника и спровоцировать соперников на ошибку.",
+  "authors": [
+    "Jun Sasaki",
+    "Ian Parovel"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 9,
+  "year": 2010,
+  "complexity": 1.41,
+  "categories": [
+    "Блеф",
+    "Дедукция",
+    "Детектив",
+    "Bluffing",
+    "Deduction",
+    "Murder / Mystery"
+  ],
+  "mechanics": [
+    "Memory"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/in_a_grove/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.34,
+      "scale": 10,
+      "votes": 1478,
+      "url": "https://boardgamegeek.com/boardgame/102181"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1118539"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/in_a_grove"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/102181"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181522.jpg",
+    "raw-images/IMG_20261206_181525.jpg",
+    "raw-images/IMG_20261206_181530.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:54:05.757Z",
+  "cover": "in-a-grove/cover.jpg",
+  "gallery": [
+    "in-a-grove/gallery-1.jpg",
+    "in-a-grove/gallery-2.jpg"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "get-on-board-new-york-london",
+  "title": "Счастливый Билет. Нью-Йорк и Лондон",
+  "originalTitle": "Get on Board: New York & London",
+  "description": "Семейная игра о прокладке автобусных маршрутов по Нью-Йорку и Лондону. Игроки отмечают линии на общем поле, перевозят разных пассажиров и выполняют задания в личных маршрутных листах.",
+  "authors": [
+    "Saashi",
+    "Monsieur Z",
+    "Xavier Taverne"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2022,
+  "complexity": 1.9,
+  "categories": [
+    "Перевозки",
+    "Путешествия",
+    "Transportation"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Connections",
+    "Line Drawing",
+    "Network and Route Building",
+    "Paper-and-Pencil",
+    "Race"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/get_on_board_london_new_york/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.93,
+      "scale": 10,
+      "votes": 3606,
+      "url": "https://boardgamegeek.com/boardgame/347013"
+    },
+    {
+      "source": "Tesera",
+      "value": 5.63,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2008184"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/get_on_board_london_new_york"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/347013"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183324.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:51:49.967Z",
+  "cover": "get-on-board-new-york-london/cover.jpg",
+  "gallery": [
+    "get-on-board-new-york-london/gallery-1.jpg"
+  ]
+}

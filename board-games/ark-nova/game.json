@@ -1,0 +1,71 @@
+{
+  "slug": "ark-nova",
+  "title": "Ark Nova",
+  "originalTitle": "Ark Nova",
+  "description": "Стратегия о строительстве современного зоопарка: используйте пять карт действий с переменной силой, размещайте животных и поддерживайте проекты охраны природы.",
+  "authors": [
+    "Loïc Billiau",
+    "Mathias Wigge"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 150,
+  "minAge": 14,
+  "year": 2021,
+  "complexity": 3.8,
+  "categories": [
+    "Животные",
+    "Экономика",
+    "Экология",
+    "Animals",
+    "Environmental"
+  ],
+  "mechanics": [
+    "Auction: Dutch",
+    "Contracts",
+    "End Game Bonuses",
+    "Events",
+    "Expiring Actions"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.28,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/ark_nova/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.54,
+      "scale": 10,
+      "votes": 64411,
+      "url": "https://boardgamegeek.com/boardgame/342942"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.22,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1916259"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/ark_nova"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/342942"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172106.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T19:17:07.157Z",
+  "cover": "ark-nova/cover.jpg",
+  "gallery": []
+}

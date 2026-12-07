@@ -1,0 +1,73 @@
+{
+  "slug": "rolling-realms",
+  "title": "Грани миров",
+  "originalTitle": "Rolling Realms",
+  "description": "Масштабируемая игра с кубиками и заполнением листов, состоящая из девяти мини-игр по мотивам проектов Stonemaier Games. В каждой партии используются три мира, а победитель определяется по итогам трёх последовательных игр.",
+  "authors": [
+    "Jamey Stegmaier"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 14,
+  "year": 2021,
+  "complexity": 2,
+  "categories": [
+    "Распечатай и играй",
+    "Number",
+    "Print & Play"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Dice Rolling",
+    "Paper-and-Pencil",
+    "Simultaneous Action Selection",
+    "Solo / Solitaire Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/rolling_realms/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": 5223,
+      "url": "https://boardgamegeek.com/boardgame/305682"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.32,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1724484"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/rolling_realms"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/305682"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181522.jpg",
+    "raw-images/IMG_20261206_181525.jpg",
+    "raw-images/IMG_20261206_181530.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-06T20:32:46.669Z",
+  "cover": "rolling-realms/cover.jpg",
+  "gallery": [
+    "rolling-realms/gallery-1.jpg",
+    "rolling-realms/gallery-2.jpg"
+  ]
+}
